@@ -1,0 +1,10 @@
+{
+  "name": "ALLÔ SOS BÉNIN",
+  "short_name": "ALLÔ SOS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#071a33",
+  "description": "Accès rapide aux numéros de secours, d’assistance et aux services publics au Bénin.",
+  "icons": []
+}
